@@ -12,13 +12,12 @@ This is Yutian's test project for using [Claude Code](https://claude.com/claude-
 
 - **Server:** `plummerlab01`
 - **Project folder:** `/mnt/plummergrp/Yutian/test`
-- **GitHub repository:** https://github.com/Margery0011/claude-test (private)
+- **GitHub repository:** https://github.com/Margery0011/claude-test (public)
 - **Authentication:** GitHub CLI (`gh auth login`) over HTTPS
 
 ## Contents
 
-- `Deep-Learning-Triptolide-ncRNAsequence-target-prediction-model/`
-- `Predicting-Probability-and-the-Level-of-Dementia-Using-Machine-Learning-Models/`
+Currently only this README. Earlier, unrelated project folders were removed from this repository, which now contains only material about the Claude Code, GitHub and lab server workflow.
 
 ## Author
 
